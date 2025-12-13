@@ -4,6 +4,8 @@ This project implements a scalable multi-tenant backend architecture using FastA
 A master database stores global metadata, while each organization receives its own dynamically created MongoDB collection.
 The backend includes CRUD operations for organizations, authentication, and containerized deployment.
 
+<img width="656" height="996" alt="FastAPI Multi-Tenant Backend (MongoDB + JWT + Docker) - visual selection" src="https://github.com/user-attachments/assets/df2cbbc3-1063-41ae-b38b-ee63b3ae864f" />
+
 Features
 
 Multi-tenant backend architecture
@@ -177,5 +179,6 @@ JWT authentication
 CRUD operations for organizations
 
 Docker support
-<img width="656" height="996" alt="FastAPI Multi-Tenant Backend (MongoDB + JWT + Docker) - visual selection" src="https://github.com/user-attachments/assets/df2cbbc3-1063-41ae-b38b-ee63b3ae864f" />
+
+
 
